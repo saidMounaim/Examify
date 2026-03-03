@@ -1,6 +1,10 @@
 # Examify
 
+[![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blueviolet)](https://claude.ai/claude-code)
+
 Transform PDFs into exam questions using AI-powered RAG (Retrieval-Augmented Generation).
+
+> This project was developed using [Claude Code](https://claude.ai/claude-code), Anthropic's AI-powered coding assistant.
 
 ## Features
 
@@ -36,7 +40,7 @@ Transform PDFs into exam questions using AI-powered RAG (Retrieval-Augmented Gen
 
 ```bash
 # Clone the repository
-git clone <repository-url>
+git clone https://github.com/saidMounaim/Examify.git
 cd examify
 
 # Install dependencies
@@ -183,20 +187,20 @@ await deleteQuestion(questionId);
 
 ### Documents
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/api/documents` | List user's documents |
-| POST | `/api/documents/upload` | Upload PDF (max 2) |
-| DELETE | `/api/documents/:id` | Delete document |
+| Method | Endpoint                | Description           |
+| ------ | ----------------------- | --------------------- |
+| GET    | `/api/documents`        | List user's documents |
+| POST   | `/api/documents/upload` | Upload PDF (max 2)    |
+| DELETE | `/api/documents/:id`    | Delete document       |
 
 ### Questions
 
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| GET | `/api/questions` | List questions |
-| GET | `/api/questions?documentId=xxx` | Filter by document |
-| DELETE | `/api/questions?id=xxx` | Delete question |
-| POST | `/api/questions/generate/:docId` | Generate questions |
+| Method | Endpoint                         | Description        |
+| ------ | -------------------------------- | ------------------ |
+| GET    | `/api/questions`                 | List questions     |
+| GET    | `/api/questions?documentId=xxx`  | Filter by document |
+| DELETE | `/api/questions?id=xxx`          | Delete question    |
+| POST   | `/api/questions/generate/:docId` | Generate questions |
 
 #### Generate Questions Request
 
